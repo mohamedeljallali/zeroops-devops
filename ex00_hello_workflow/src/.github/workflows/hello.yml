@@ -1,3 +1,5 @@
+name: CI Run
+
 on:
   push:
     branch: [main]
