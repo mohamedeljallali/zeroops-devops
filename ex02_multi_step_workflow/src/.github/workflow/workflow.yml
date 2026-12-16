@@ -1,0 +1,18 @@
+name: Multistep Workflow
+
+on:
+  push:
+    branch: [main]
+jobs:
+  build:
+      runs-on: ubuntu-latest
+      steps:
+        uses: actions/checkout@v4
+        name: Build and report CI context
+        env:
+          BUILD_REPOSITORY: ${{ github.repository }}
+          BUILD_BRANCH: ${{ github.ref_name }}
+          BUILD_SHA: ${{ github.sha }}
+        run: |
+          gcc src/main.c -o program
+          ./program
