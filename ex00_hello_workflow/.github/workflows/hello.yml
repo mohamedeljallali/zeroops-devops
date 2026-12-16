@@ -1,8 +1,8 @@
-name: CI Run
+name: Hello ZeroOps
 on:
   push:
     branches: [main]
-job:
+jobs:
   runs-on: ubuntu-latest
   steps:
   - uses: actions/checkout@v4
