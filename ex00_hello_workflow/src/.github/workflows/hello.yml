@@ -1,0 +1,9 @@
+on:
+  push:
+    branch: [main]
+job:
+  run-on: ubuntu-latest
+  steps:
+  - uses: actions/checkout@v4
+  - run: gcc src/main.c -o program
+  - run: ./program
