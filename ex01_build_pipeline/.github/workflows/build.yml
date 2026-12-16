@@ -3,7 +3,7 @@ name: Check, Build and Run
 on:
   push:
     branch: [main]
-job:
+jobs:
   runs-on: ubuntu-latest
   steps:
     uses: actions/checkout@v4
