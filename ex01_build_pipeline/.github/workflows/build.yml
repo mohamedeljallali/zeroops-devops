@@ -1,15 +1,15 @@
 name: Check, Build and Run
-
 on:
   push:
     branch: [main]
 jobs:
-  runs-on: ubuntu-latest
-  steps:
-    uses: actions/checkout@v4
-    run: gcc --version
-    run: pwd
-    run: ls -la
-    run: gcc src/main.c -o program
-    run: ./program
+  implement:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - run: gcc --version
+    - run: pwd
+    - run: ls -la
+    - run: gcc src/main.c -o program
+    - run: ./program
     
