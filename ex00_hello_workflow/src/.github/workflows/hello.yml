@@ -1,0 +1,5 @@
+job: hello
+  - run: ubuntu-latest
+  - uses: actions/checkout@v4
+  - run: gcc src/main.c -o program
+  - run: ./program
